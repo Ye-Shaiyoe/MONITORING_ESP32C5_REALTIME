@@ -15,8 +15,8 @@
 #define RX1_PIN   4   // Tip   3.5mm → TX Fluke masuk RX ESP32
 #define TX1_PIN   5   // Ring  3.5mm → TX ESP32 keluar ke RX Fluke (command mode)
 
-const char*  ssid     = "MAIN MASS";
-const char*  password = "massaK46";
+const char*  ssid     = "Akrom200812";
+const char*  password = "321321321";
 const char*  host     = "sasa.id";
 const String path     = "/kemendag/indo/indo/kirimdata5.php";
 
