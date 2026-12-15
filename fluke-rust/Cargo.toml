@@ -1,0 +1,20 @@
+[package]
+name = "fluke-monitor"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+# default = auto print; aktifkan ini kalau ESP32 yang query "MEAS? 1"
+command-mode = []
+
+[dependencies]
+esp-idf-svc = "0.54.2"
+embedded-svc = "0.29"
+anyhow = "1"
+log = "0.4"
+
+[build-dependencies]
+embuild = "0.33"
+
+[profile.release]
+opt-level = "s"
